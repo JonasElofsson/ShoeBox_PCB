@@ -498,6 +498,114 @@
 <Pin Name="G1:1" Net="8"/>
 <Properties Ver="1"/>
 </PartRef>
+<PartRef Name="25LC640" Ver="1">
+<Symbol Name="SO8M"/>
+<Gate Name="25LC640" Swap="1" Index="1"/>
+<Pad Name="2" Net="1"/>
+<Pad Name="3" Net="2"/>
+<Pad Name="4" Net="3"/>
+<Pad Name="5" Net="4"/>
+<Pad Name="6" Net="5"/>
+<Pad Name="7" Net="6"/>
+<Pad Name="8" Net="7"/>
+<Pad Name="1" Net="8"/>
+<Pin Name="G1:2" Net="1"/>
+<Pin Name="G1:3" Net="2"/>
+<Pin Name="G1:4" Net="3"/>
+<Pin Name="G1:5" Net="4"/>
+<Pin Name="G1:6" Net="5"/>
+<Pin Name="G1:7" Net="6"/>
+<Pin Name="G1:8" Net="7"/>
+<Pin Name="G1:1" Net="8"/>
+<Properties Ver="1"/>
+</PartRef>
+<PartRef Name="DB25_socket_EU" Ver="1">
+<Symbol Name="DB25_socket"/>
+<Gate Name="PL" Swap="1" Index="1"/>
+<Gate Name="PL" Swap="1" Index="2"/>
+<Gate Name="PL" Swap="1" Index="3"/>
+<Gate Name="PL" Swap="1" Index="4"/>
+<Gate Name="PL" Swap="1" Index="5"/>
+<Gate Name="PL" Swap="1" Index="6"/>
+<Gate Name="PL" Swap="1" Index="7"/>
+<Gate Name="PL" Swap="1" Index="8"/>
+<Gate Name="PL" Swap="1" Index="9"/>
+<Gate Name="PL" Swap="1" Index="10"/>
+<Gate Name="PL" Swap="1" Index="11"/>
+<Gate Name="PL" Swap="1" Index="12"/>
+<Gate Name="PL" Swap="1" Index="13"/>
+<Gate Name="PL" Swap="1" Index="14"/>
+<Gate Name="PL" Swap="1" Index="15"/>
+<Gate Name="PL" Swap="1" Index="16"/>
+<Gate Name="PL" Swap="1" Index="17"/>
+<Gate Name="PL" Swap="1" Index="18"/>
+<Gate Name="PL" Swap="1" Index="19"/>
+<Gate Name="PL" Swap="1" Index="20"/>
+<Gate Name="PL" Swap="1" Index="21"/>
+<Gate Name="PL" Swap="1" Index="22"/>
+<Gate Name="PL" Swap="1" Index="23"/>
+<Gate Name="PL" Swap="1" Index="24"/>
+<Gate Name="PL" Swap="1" Index="25"/>
+<Gate Name="PL" Swap="1" Index="26"/>
+<Gate Name="PL" Swap="1" Index="27"/>
+<Pad Name="26" Net="1"/>
+<Pad Name="27" Net="2"/>
+<Pad Name="10" Net="3"/>
+<Pad Name="2" Net="4"/>
+<Pad Name="3" Net="5"/>
+<Pad Name="11" Net="6"/>
+<Pad Name="4" Net="7"/>
+<Pad Name="5" Net="8"/>
+<Pad Name="6" Net="9"/>
+<Pad Name="7" Net="10"/>
+<Pad Name="8" Net="11"/>
+<Pad Name="9" Net="12"/>
+<Pad Name="12" Net="13"/>
+<Pad Name="19" Net="14"/>
+<Pad Name="13" Net="15"/>
+<Pad Name="14" Net="16"/>
+<Pad Name="15" Net="17"/>
+<Pad Name="16" Net="18"/>
+<Pad Name="17" Net="19"/>
+<Pad Name="18" Net="20"/>
+<Pad Name="1" Net="21"/>
+<Pad Name="20" Net="22"/>
+<Pad Name="21" Net="23"/>
+<Pad Name="22" Net="24"/>
+<Pad Name="23" Net="25"/>
+<Pad Name="24" Net="26"/>
+<Pad Name="25" Net="27"/>
+<Pin Name="G26:1" Net="1"/>
+<Pin Name="G27:1" Net="2"/>
+<Pin Name="G10:1" Net="3"/>
+<Pin Name="G2:1" Net="4"/>
+<Pin Name="G3:1" Net="5"/>
+<Pin Name="G11:1" Net="6"/>
+<Pin Name="G4:1" Net="7"/>
+<Pin Name="G5:1" Net="8"/>
+<Pin Name="G6:1" Net="9"/>
+<Pin Name="G7:1" Net="10"/>
+<Pin Name="G8:1" Net="11"/>
+<Pin Name="G9:1" Net="12"/>
+<Pin Name="G12:1" Net="13"/>
+<Pin Name="G19:1" Net="14"/>
+<Pin Name="G13:1" Net="15"/>
+<Pin Name="G14:1" Net="16"/>
+<Pin Name="G15:1" Net="17"/>
+<Pin Name="G16:1" Net="18"/>
+<Pin Name="G17:1" Net="19"/>
+<Pin Name="G18:1" Net="20"/>
+<Pin Name="G1:1" Net="21"/>
+<Pin Name="G20:1" Net="22"/>
+<Pin Name="G21:1" Net="23"/>
+<Pin Name="G22:1" Net="24"/>
+<Pin Name="G23:1" Net="25"/>
+<Pin Name="G24:1" Net="26"/>
+<Pin Name="G25:1" Net="27"/>
+<Properties Ver="1">
+<A Key="PRDESC" Value="OBS!!! Hylsdon!!!"/>
+</Properties>
+</PartRef>
 </partReferences>
 <pcbRules>
 <globalRule Name="_PCBGlobal">
@@ -551,6 +659,10 @@
 <net Name="MOSI" netClass="NONE"/>
 <net Name="MISO" netClass="NONE"/>
 <net Name="SCK" netClass="NONE"/>
+<net Name="$UN22" netClass="NONE"/>
+<net Name="$UN29" netClass="NONE"/>
+<net Name="$UN30" netClass="NONE"/>
+<net Name="$UN31" netClass="NONE"/>
 <net Name="$UN23" netClass="NONE"/>
 <net Name="$UN24" netClass="NONE"/>
 <net Name="$UN25" netClass="NONE"/>
@@ -578,51 +690,152 @@
 <net Name="$UN6" netClass="NONE"/>
 <net Name="$UN7" netClass="NONE"/>
 <net Name="$UN8" netClass="NONE"/>
-<net Name="$UN22" netClass="NONE"/>
-<net Name="$UN29" netClass="NONE"/>
-<net Name="$UN30" netClass="NONE"/>
-<net Name="$UN31" netClass="NONE"/>
 </nets>
 <compClasses>
-<compClass PartNumber="NONE" PartRef="74HCT125" Symbol="SPC1" PartName="?" Value="?" Power="?">
-<I Name="{35D7B4BB-50A1-5d14-14CA-946E7813D4E1}" Designator="U5">
+<compClass PartNumber="NONE" PartRef="DB25_socket_EU" Symbol="PL" PartName="?" Value="?" Power="?">
+<I Name="{3B36AD58-69D4-8765-461B-62FDDE63E104}" Designator="J6">
 <Pins>
-<Pin Name="1" Net="0V" pinOut="7"/>
-<Pin Name="2" Net="3v3" pinOut="14"/>
+<Pin Name="1" Net="NONE" pinOut="1"/>
 </Pins>
 </I>
-</compClass>
-<compClass PartNumber="NONE" PartRef="74HCT125" Symbol="TRISTATEBUFFER" PartName="?" Value="?" Power="?">
-<I Name="{35D7B4AE-506A-3b36-DCEC-5D6AA29EB97B}" Designator="U5">
+<I Name="{3B36AD4B-699D-6587-0F3D-2BF908EEC69D}" Designator="J6">
 <Pins>
-<Pin Name="A" Net="MOSI" pinOut="2"/>
-<Pin Name="OE" Net="3v3" pinOut="1"/>
-<Pin Name="Y" Net="$UN31" pinOut="3"/>
+<Pin Name="1" Net="NONE" pinOut="2"/>
 </Pins>
 </I>
-<I Name="{35D7B4A1-5033-1957-A50D-2665CB2A9E14}" Designator="U5">
+<I Name="{3B36AD3E-6965-43a9-D75F-F3F5317AAB37}" Designator="J6">
 <Pins>
-<Pin Name="A" Net="SCK" pinOut="5"/>
-<Pin Name="OE" Net="3v3" pinOut="4"/>
-<Pin Name="Y" Net="$UN30" pinOut="6"/>
+<Pin Name="1" Net="NONE" pinOut="3"/>
 </Pins>
 </I>
-<I Name="{35D7B494-4FFB-7779-6D2F-EE61F5B583AE}" Designator="U5">
+<I Name="{3B36AD31-692E-21cb-A081-BCF15B0590D0}" Designator="J6">
 <Pins>
-<Pin Name="A" Net="DISP_CS" pinOut="9"/>
-<Pin Name="OE" Net="3v3" pinOut="10"/>
-<Pin Name="Y" Net="$UN29" pinOut="8"/>
+<Pin Name="1" Net="NONE" pinOut="4"/>
 </Pins>
 </I>
-<I Name="{35D7B487-4FC4-559b-3651-B75D1E416847}" Designator="U5">
+<I Name="{3B36AD24-68F6-7fec-69A2-85ED8491756A}" Designator="J6">
 <Pins>
-<Pin Name="A" Net="DISP_DS" pinOut="12"/>
-<Pin Name="OE" Net="3v3" pinOut="13"/>
-<Pin Name="Y" Net="$UN22" pinOut="11"/>
+<Pin Name="1" Net="NONE" pinOut="5"/>
+</Pins>
+</I>
+<I Name="{3B36AD17-68BF-5e0e-31C4-4EE9AE1C5A04}" Designator="J6">
+<Pins>
+<Pin Name="1" Net="NONE" pinOut="6"/>
+</Pins>
+</I>
+<I Name="{3B36AD0A-6887-3c30-FAE6-17E5D7A8409D}" Designator="J6">
+<Pins>
+<Pin Name="1" Net="NONE" pinOut="7"/>
+</Pins>
+</I>
+<I Name="{3B36ACFD-6850-1a52-C207-DFE101332537}" Designator="J6">
+<Pins>
+<Pin Name="1" Net="NONE" pinOut="8"/>
+</Pins>
+</I>
+<I Name="{3B36ACF0-6819-7873-8B29-A8DD2ABF0AD0}" Designator="J6">
+<Pins>
+<Pin Name="1" Net="NONE" pinOut="9"/>
+</Pins>
+</I>
+<I Name="{3B36ACE3-67E1-5695-534B-71D9544AEF6A}" Designator="J6">
+<Pins>
+<Pin Name="1" Net="NONE" pinOut="10"/>
+</Pins>
+</I>
+<I Name="{3B36ACD6-67AA-34b7-1C6D-3AD57DD6D403}" Designator="J6">
+<Pins>
+<Pin Name="1" Net="NONE" pinOut="11"/>
+</Pins>
+</I>
+<I Name="{3B36ACC9-6772-12d8-E48E-02D0A761B99D}" Designator="J6">
+<Pins>
+<Pin Name="1" Net="NONE" pinOut="12"/>
+</Pins>
+</I>
+<I Name="{3B36ACBC-673B-70fa-ADB0-CBCCD1ED9E37}" Designator="J6">
+<Pins>
+<Pin Name="1" Net="NONE" pinOut="13"/>
+</Pins>
+</I>
+<I Name="{3B36ACA0-66D2-5952-4408-D9D39B632555}" Designator="J6">
+<Pins>
+<Pin Name="1" Net="NONE" pinOut="14"/>
+</Pins>
+</I>
+<I Name="{3B36AC93-669B-3773-0D29-A2CFC5EF0AEF}" Designator="J6">
+<Pins>
+<Pin Name="1" Net="NONE" pinOut="15"/>
+</Pins>
+</I>
+<I Name="{3B36AC86-6663-1595-D64B-6BCAEF7AEF88}" Designator="J6">
+<Pins>
+<Pin Name="1" Net="NONE" pinOut="16"/>
+</Pins>
+</I>
+<I Name="{3B36AC79-662C-73b7-9E6D-34C61806D422}" Designator="J6">
+<Pins>
+<Pin Name="1" Net="NONE" pinOut="17"/>
+</Pins>
+</I>
+<I Name="{3B36AC6C-65F5-51d9-678E-FCC24291B9BC}" Designator="J6">
+<Pins>
+<Pin Name="1" Net="NONE" pinOut="18"/>
+</Pins>
+</I>
+<I Name="{3B36AC5F-65BD-2ffa-2FB0-C5BE6B1D9E55}" Designator="J6">
+<Pins>
+<Pin Name="1" Net="NONE" pinOut="19"/>
+</Pins>
+</I>
+<I Name="{3B36AC52-6586-0e1c-F8D2-8EBA95A884EF}" Designator="J6">
+<Pins>
+<Pin Name="1" Net="NONE" pinOut="20"/>
+</Pins>
+</I>
+<I Name="{3B36AC45-654E-6c3e-C0F4-57B6BE346988}" Designator="J6">
+<Pins>
+<Pin Name="1" Net="NONE" pinOut="21"/>
+</Pins>
+</I>
+<I Name="{3B36AC38-6517-4a5f-8915-20B2E8BF4E22}" Designator="J6">
+<Pins>
+<Pin Name="1" Net="NONE" pinOut="22"/>
+</Pins>
+</I>
+<I Name="{3B36AC2B-64DF-2881-5137-E8AE114B33BB}" Designator="J6">
+<Pins>
+<Pin Name="1" Net="NONE" pinOut="23"/>
+</Pins>
+</I>
+<I Name="{3B36AC1E-64A8-86a3-1A59-B1AA3BD61855}" Designator="J6">
+<Pins>
+<Pin Name="1" Net="NONE" pinOut="24"/>
+</Pins>
+</I>
+<I Name="{3B36AC11-6470-64c5-E27A-7AA66462FDEF}" Designator="J6">
+<Pins>
+<Pin Name="1" Net="NONE" pinOut="25"/>
+</Pins>
+</I>
+<I Name="{3B36AC04-6439-42e6-AB9C-43A28EEDE288}" Designator="J6">
+<Pins>
+<Pin Name="1" Net="NONE" pinOut="26"/>
+</Pins>
+</I>
+<I Name="{3B36ABF7-6401-2108-74BE-0B9EB779C822}" Designator="J6">
+<Pins>
+<Pin Name="1" Net="NONE" pinOut="27"/>
 </Pins>
 </I>
 </compClass>
 <compClass PartNumber="NONE" PartRef="C0603" Symbol="CAP" PartName="?" Value="100n" Power="?">
+<I Name="{3B28F2D9-0FAF-81da-2190-4795174DB4E4}" Designator="C21">
+<Pins>
+<Pin Name="1" Net="+5V" pinOut="1"/>
+<Pin Name="2" Net="0V" pinOut="2"/>
+</Pins>
+</I>
 <I Name="{35BE079F-765A-0905-CCBA-640C66DCAF9D}" Designator="C20">
 <Pins>
 <Pin Name="1" Net="+8V" pinOut="1"/>
@@ -663,6 +876,58 @@
 <Pins>
 <Pin Name="1" Net="+5V" pinOut="1"/>
 <Pin Name="2" Net="0V" pinOut="2"/>
+</Pins>
+</I>
+</compClass>
+<compClass PartNumber="NONE" PartRef="25LC640" Symbol="25LC640" PartName="?" Value="25LC640" Power="?">
+<I Name="{3B24D3CE-1A4E-8338-C0EE-BB91D3821AA0}" Designator="U6">
+<Pins>
+<Pin Name="1" Net="EE_CS" pinOut="1"/>
+<Pin Name="2" Net="MISO" pinOut="2"/>
+<Pin Name="3" Net="+5V" pinOut="3"/>
+<Pin Name="4" Net="0V" pinOut="4"/>
+<Pin Name="5" Net="MOSI" pinOut="5"/>
+<Pin Name="6" Net="SCK" pinOut="6"/>
+<Pin Name="7" Net="+5V" pinOut="7"/>
+<Pin Name="8" Net="+5V" pinOut="8"/>
+</Pins>
+</I>
+</compClass>
+<compClass PartNumber="NONE" PartRef="74HCT125" Symbol="SPC1" PartName="?" Value="?" Power="?">
+<I Name="{35D7B4BB-50A1-5d14-14CA-946E7813D4E1}" Designator="U5">
+<Pins>
+<Pin Name="1" Net="0V" pinOut="7"/>
+<Pin Name="2" Net="3v3" pinOut="14"/>
+</Pins>
+</I>
+</compClass>
+<compClass PartNumber="NONE" PartRef="74HCT125" Symbol="TRISTATEBUFFER" PartName="?" Value="74LVC126" Power="?">
+<I Name="{35D7B4AE-506A-3b36-DCEC-5D6AA29EB97B}" Designator="U5">
+<Pins>
+<Pin Name="A" Net="MOSI" pinOut="2"/>
+<Pin Name="OE" Net="3v3" pinOut="1"/>
+<Pin Name="Y" Net="$UN31" pinOut="3"/>
+</Pins>
+</I>
+<I Name="{35D7B4A1-5033-1957-A50D-2665CB2A9E14}" Designator="U5">
+<Pins>
+<Pin Name="A" Net="SCK" pinOut="5"/>
+<Pin Name="OE" Net="3v3" pinOut="4"/>
+<Pin Name="Y" Net="$UN30" pinOut="6"/>
+</Pins>
+</I>
+<I Name="{35D7B494-4FFB-7779-6D2F-EE61F5B583AE}" Designator="U5">
+<Pins>
+<Pin Name="A" Net="DISP_CS" pinOut="9"/>
+<Pin Name="OE" Net="3v3" pinOut="10"/>
+<Pin Name="Y" Net="$UN29" pinOut="8"/>
+</Pins>
+</I>
+<I Name="{35D7B487-4FC4-559b-3651-B75D1E416847}" Designator="U5">
+<Pins>
+<Pin Name="A" Net="DISP_DS" pinOut="12"/>
+<Pin Name="OE" Net="3v3" pinOut="13"/>
+<Pin Name="Y" Net="$UN22" pinOut="11"/>
 </Pins>
 </I>
 </compClass>
