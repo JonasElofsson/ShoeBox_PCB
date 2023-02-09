@@ -631,39 +631,53 @@
 <net Name="EE_CS" netClass="NONE"/>
 <net Name="DISP_CS" netClass="NONE"/>
 <net Name="DISP_DS" netClass="NONE"/>
-<net Name="3v3" netClass="NONE"/>
 <net Name="CTRL_PHB" netClass="NONE"/>
 <net Name="CTRL_PHA" netClass="NONE"/>
 <net Name="CTRL_BUT" netClass="NONE"/>
 <net Name="RADIO_EN" netClass="NONE"/>
+<net Name="AUDIO" netClass="NONE"/>
+<net Name="INPUT_ENABLE" netClass="NONE"/>
+<net Name="TONE_ENABLE" netClass="NONE"/>
+<net Name="MIC_ENABLE" netClass="NONE"/>
+<net Name="IO_CS" netClass="NONE"/>
+<net Name="MISO" netClass="NONE"/>
+<net Name="RSSI" netClass="NONE"/>
+<net Name="LOCK" netClass="NONE"/>
+<net Name="BUSY" netClass="NONE"/>
 <net Name="RADIO_CS" netClass="NONE"/>
+<net Name="MOSI" netClass="NONE"/>
+<net Name="SCK" netClass="NONE"/>
 <net Name="PTT" netClass="NONE"/>
 <net Name="TXSH" netClass="NONE"/>
 <net Name="TXP" netClass="NONE"/>
 <net Name="RADEN" netClass="NONE"/>
-<net Name="RSSI" netClass="NONE"/>
-<net Name="LOCK" netClass="NONE"/>
-<net Name="BUSY" netClass="NONE"/>
-<net Name="RXAUD" netClass="NONE"/>
-<net Name="+8V" netClass="NONE"/>
-<net Name="AUDIO" netClass="NONE"/>
-<net Name="TXAUD" netClass="NONE"/>
-<net Name="MIC_BUTTON" netClass="NONE"/>
-<net Name="INPUT_ENABLE" netClass="NONE"/>
-<net Name="TONE_ENABLE" netClass="NONE"/>
-<net Name="MIC_ENABLE" netClass="NONE"/>
+<net Name="SPEAKER" netClass="NONE"/>
+<net Name="IO_A3" netClass="NONE"/>
+<net Name="IO_D3" netClass="NONE"/>
+<net Name="IO_7" netClass="NONE"/>
+<net Name="IO_6" netClass="NONE"/>
+<net Name="IO_5" netClass="NONE"/>
+<net Name="IO_4" netClass="NONE"/>
+<net Name="IO_3" netClass="NONE"/>
+<net Name="IO_2" netClass="NONE"/>
+<net Name="IO_1" netClass="NONE"/>
+<net Name="IO_0" netClass="NONE"/>
 <net Name="nMUTE" netClass="NONE"/>
-<net Name="IO_CS" netClass="NONE"/>
-<net Name="0V" netClass="NONE"/>
+<net Name="TXAUD" netClass="NONE"/>
+<net Name="RXAUD" netClass="NONE"/>
+<net Name="I2CD" netClass="NONE"/>
+<net Name="I2CC" netClass="NONE"/>
+<net Name="3v3" netClass="NONE"/>
 <net Name="+5V" netClass="NONE"/>
-<net Name="MOSI" netClass="NONE"/>
-<net Name="MISO" netClass="NONE"/>
-<net Name="SCK" netClass="NONE"/>
+<net Name="+8V" netClass="NONE"/>
+<net Name="MIC_BUTTON" netClass="NONE"/>
+<net Name="MIC" netClass="NONE"/>
+<net Name="AUDIO_IN" netClass="NONE"/>
+<net Name="SPEAKER_GND" netClass="NONE"/>
 <net Name="$UN22" netClass="NONE"/>
 <net Name="$UN29" netClass="NONE"/>
 <net Name="$UN30" netClass="NONE"/>
 <net Name="$UN31" netClass="NONE"/>
-<net Name="$UN23" netClass="NONE"/>
 <net Name="$UN24" netClass="NONE"/>
 <net Name="$UN25" netClass="NONE"/>
 <net Name="$UN26" netClass="NONE"/>
@@ -675,7 +689,6 @@
 <net Name="$UN12" netClass="NONE"/>
 <net Name="$UN13" netClass="NONE"/>
 <net Name="$UN14" netClass="NONE"/>
-<net Name="$UN15" netClass="NONE"/>
 <net Name="$UN16" netClass="NONE"/>
 <net Name="$UN17" netClass="NONE"/>
 <net Name="$UN18" netClass="NONE"/>
@@ -689,163 +702,53 @@
 <net Name="$UN5" netClass="NONE"/>
 <net Name="$UN6" netClass="NONE"/>
 <net Name="$UN7" netClass="NONE"/>
-<net Name="$UN8" netClass="NONE"/>
 </nets>
 <compClasses>
-<compClass PartNumber="NONE" PartRef="DB25_socket_EU" Symbol="PL" PartName="?" Value="?" Power="?">
-<I Name="{3B36AD58-69D4-8765-461B-62FDDE63E104}" Designator="J6">
+<compClass PartNumber="NONE" PartRef="C_dia=6,6mm" Symbol="CAPEL" PartName="?" Value="220u" Power="?">
+<I Name="{455CB1F5-777A-892e-ECE4-D9E0DCBCE299}" Designator="C24">
 <Pins>
-<Pin Name="1" Net="NONE" pinOut="1"/>
+<Pin Name="1" Net="+8V" pinOut="1"/>
+<Pin Name="2" Net="SPEAKER_GND" pinOut="2"/>
 </Pins>
 </I>
-<I Name="{3B36AD4B-699D-6587-0F3D-2BF908EEC69D}" Designator="J6">
+<I Name="{2F6D6127-2A2E-76f0-A0A6-0B7C89BDCD99}" Designator="C15">
 <Pins>
-<Pin Name="1" Net="NONE" pinOut="2"/>
+<Pin Name="1" Net="$UN10" pinOut="1"/>
+<Pin Name="2" Net="SPEAKER" pinOut="2"/>
 </Pins>
 </I>
-<I Name="{3B36AD3E-6965-43a9-D75F-F3F5317AAB37}" Designator="J6">
+</compClass>
+<compClass PartNumber="NONE" PartRef="C0603" Symbol="CAP" PartName="?" Value="470n" Power="?">
+<I Name="{455C032D-3C9D-2d2d-0FE3-87B88CE0B543}" Designator="C23">
 <Pins>
-<Pin Name="1" Net="NONE" pinOut="3"/>
-</Pins>
-</I>
-<I Name="{3B36AD31-692E-21cb-A081-BCF15B0590D0}" Designator="J6">
-<Pins>
-<Pin Name="1" Net="NONE" pinOut="4"/>
-</Pins>
-</I>
-<I Name="{3B36AD24-68F6-7fec-69A2-85ED8491756A}" Designator="J6">
-<Pins>
-<Pin Name="1" Net="NONE" pinOut="5"/>
-</Pins>
-</I>
-<I Name="{3B36AD17-68BF-5e0e-31C4-4EE9AE1C5A04}" Designator="J6">
-<Pins>
-<Pin Name="1" Net="NONE" pinOut="6"/>
-</Pins>
-</I>
-<I Name="{3B36AD0A-6887-3c30-FAE6-17E5D7A8409D}" Designator="J6">
-<Pins>
-<Pin Name="1" Net="NONE" pinOut="7"/>
-</Pins>
-</I>
-<I Name="{3B36ACFD-6850-1a52-C207-DFE101332537}" Designator="J6">
-<Pins>
-<Pin Name="1" Net="NONE" pinOut="8"/>
-</Pins>
-</I>
-<I Name="{3B36ACF0-6819-7873-8B29-A8DD2ABF0AD0}" Designator="J6">
-<Pins>
-<Pin Name="1" Net="NONE" pinOut="9"/>
-</Pins>
-</I>
-<I Name="{3B36ACE3-67E1-5695-534B-71D9544AEF6A}" Designator="J6">
-<Pins>
-<Pin Name="1" Net="NONE" pinOut="10"/>
-</Pins>
-</I>
-<I Name="{3B36ACD6-67AA-34b7-1C6D-3AD57DD6D403}" Designator="J6">
-<Pins>
-<Pin Name="1" Net="NONE" pinOut="11"/>
-</Pins>
-</I>
-<I Name="{3B36ACC9-6772-12d8-E48E-02D0A761B99D}" Designator="J6">
-<Pins>
-<Pin Name="1" Net="NONE" pinOut="12"/>
-</Pins>
-</I>
-<I Name="{3B36ACBC-673B-70fa-ADB0-CBCCD1ED9E37}" Designator="J6">
-<Pins>
-<Pin Name="1" Net="NONE" pinOut="13"/>
-</Pins>
-</I>
-<I Name="{3B36ACA0-66D2-5952-4408-D9D39B632555}" Designator="J6">
-<Pins>
-<Pin Name="1" Net="NONE" pinOut="14"/>
-</Pins>
-</I>
-<I Name="{3B36AC93-669B-3773-0D29-A2CFC5EF0AEF}" Designator="J6">
-<Pins>
-<Pin Name="1" Net="NONE" pinOut="15"/>
-</Pins>
-</I>
-<I Name="{3B36AC86-6663-1595-D64B-6BCAEF7AEF88}" Designator="J6">
-<Pins>
-<Pin Name="1" Net="NONE" pinOut="16"/>
-</Pins>
-</I>
-<I Name="{3B36AC79-662C-73b7-9E6D-34C61806D422}" Designator="J6">
-<Pins>
-<Pin Name="1" Net="NONE" pinOut="17"/>
-</Pins>
-</I>
-<I Name="{3B36AC6C-65F5-51d9-678E-FCC24291B9BC}" Designator="J6">
-<Pins>
-<Pin Name="1" Net="NONE" pinOut="18"/>
-</Pins>
-</I>
-<I Name="{3B36AC5F-65BD-2ffa-2FB0-C5BE6B1D9E55}" Designator="J6">
-<Pins>
-<Pin Name="1" Net="NONE" pinOut="19"/>
-</Pins>
-</I>
-<I Name="{3B36AC52-6586-0e1c-F8D2-8EBA95A884EF}" Designator="J6">
-<Pins>
-<Pin Name="1" Net="NONE" pinOut="20"/>
-</Pins>
-</I>
-<I Name="{3B36AC45-654E-6c3e-C0F4-57B6BE346988}" Designator="J6">
-<Pins>
-<Pin Name="1" Net="NONE" pinOut="21"/>
-</Pins>
-</I>
-<I Name="{3B36AC38-6517-4a5f-8915-20B2E8BF4E22}" Designator="J6">
-<Pins>
-<Pin Name="1" Net="NONE" pinOut="22"/>
-</Pins>
-</I>
-<I Name="{3B36AC2B-64DF-2881-5137-E8AE114B33BB}" Designator="J6">
-<Pins>
-<Pin Name="1" Net="NONE" pinOut="23"/>
-</Pins>
-</I>
-<I Name="{3B36AC1E-64A8-86a3-1A59-B1AA3BD61855}" Designator="J6">
-<Pins>
-<Pin Name="1" Net="NONE" pinOut="24"/>
-</Pins>
-</I>
-<I Name="{3B36AC11-6470-64c5-E27A-7AA66462FDEF}" Designator="J6">
-<Pins>
-<Pin Name="1" Net="NONE" pinOut="25"/>
-</Pins>
-</I>
-<I Name="{3B36AC04-6439-42e6-AB9C-43A28EEDE288}" Designator="J6">
-<Pins>
-<Pin Name="1" Net="NONE" pinOut="26"/>
-</Pins>
-</I>
-<I Name="{3B36ABF7-6401-2108-74BE-0B9EB779C822}" Designator="J6">
-<Pins>
-<Pin Name="1" Net="NONE" pinOut="27"/>
+<Pin Name="1" Net="+8V" pinOut="1"/>
+<Pin Name="2" Net="SPEAKER_GND" pinOut="2"/>
 </Pins>
 </I>
 </compClass>
 <compClass PartNumber="NONE" PartRef="C0603" Symbol="CAP" PartName="?" Value="100n" Power="?">
+<I Name="{455BE3FF-56BE-912c-30E2-32114A9D68BA}" Designator="C22">
+<Pins>
+<Pin Name="1" Net="+8V" pinOut="1"/>
+<Pin Name="2" Net="SPEAKER_GND" pinOut="2"/>
+</Pins>
+</I>
 <I Name="{3B28F2D9-0FAF-81da-2190-4795174DB4E4}" Designator="C21">
 <Pins>
 <Pin Name="1" Net="+5V" pinOut="1"/>
-<Pin Name="2" Net="0V" pinOut="2"/>
+<Pin Name="2" Net="SPEAKER_GND" pinOut="2"/>
 </Pins>
 </I>
 <I Name="{35BE079F-765A-0905-CCBA-640C66DCAF9D}" Designator="C20">
 <Pins>
 <Pin Name="1" Net="+8V" pinOut="1"/>
-<Pin Name="2" Net="0V" pinOut="2"/>
+<Pin Name="2" Net="SPEAKER_GND" pinOut="2"/>
 </Pins>
 </I>
 <I Name="{359FDE40-76B0-55b8-226E-5408BD688E65}" Designator="C19">
 <Pins>
 <Pin Name="1" Net="3v3" pinOut="1"/>
-<Pin Name="2" Net="0V" pinOut="2"/>
+<Pin Name="2" Net="SPEAKER_GND" pinOut="2"/>
 </Pins>
 </I>
 <I Name="{293C84BD-2B16-7174-882A-9FAEF8B00415}" Designator="C7">
@@ -857,25 +760,25 @@
 <I Name="{16ACA199-80F7-7aa1-6957-9443C78C8B25}" Designator="C4">
 <Pins>
 <Pin Name="1" Net="+5V" pinOut="1"/>
-<Pin Name="2" Net="0V" pinOut="2"/>
+<Pin Name="2" Net="SPEAKER_GND" pinOut="2"/>
 </Pins>
 </I>
 <I Name="{11DFAA5A-3801-1204-73BA-89713C0D012E}" Designator="C3">
 <Pins>
 <Pin Name="1" Net="+5V" pinOut="1"/>
-<Pin Name="2" Net="0V" pinOut="2"/>
+<Pin Name="2" Net="SPEAKER_GND" pinOut="2"/>
 </Pins>
 </I>
 <I Name="{11DF8B3C-5256-15ca-C880-B6BFA3363CB1}" Designator="C2">
 <Pins>
 <Pin Name="1" Net="+5V" pinOut="1"/>
-<Pin Name="2" Net="0V" pinOut="2"/>
+<Pin Name="2" Net="SPEAKER_GND" pinOut="2"/>
 </Pins>
 </I>
 <I Name="{11DE57C0-662C-0eb8-9E6E-10B61F1521EE}" Designator="C1">
 <Pins>
 <Pin Name="1" Net="+5V" pinOut="1"/>
-<Pin Name="2" Net="0V" pinOut="2"/>
+<Pin Name="2" Net="SPEAKER_GND" pinOut="2"/>
 </Pins>
 </I>
 </compClass>
@@ -885,7 +788,7 @@
 <Pin Name="1" Net="EE_CS" pinOut="1"/>
 <Pin Name="2" Net="MISO" pinOut="2"/>
 <Pin Name="3" Net="+5V" pinOut="3"/>
-<Pin Name="4" Net="0V" pinOut="4"/>
+<Pin Name="4" Net="SPEAKER_GND" pinOut="4"/>
 <Pin Name="5" Net="MOSI" pinOut="5"/>
 <Pin Name="6" Net="SCK" pinOut="6"/>
 <Pin Name="7" Net="+5V" pinOut="7"/>
@@ -896,7 +799,7 @@
 <compClass PartNumber="NONE" PartRef="74HCT125" Symbol="SPC1" PartName="?" Value="?" Power="?">
 <I Name="{35D7B4BB-50A1-5d14-14CA-946E7813D4E1}" Designator="U5">
 <Pins>
-<Pin Name="1" Net="0V" pinOut="7"/>
+<Pin Name="1" Net="SPEAKER_GND" pinOut="7"/>
 <Pin Name="2" Net="3v3" pinOut="14"/>
 </Pins>
 </I>
@@ -934,31 +837,31 @@
 <compClass PartNumber="NONE" PartRef="C0603" Symbol="CAP" PartName="?" Value="470nF" Power="?">
 <I Name="{35AF937F-4340-39c8-B27E-E742AF6FDC8E}" Designator="C20">
 <Pins>
-<Pin Name="1" Net="0V" pinOut="1"/>
+<Pin Name="1" Net="SPEAKER_GND" pinOut="1"/>
 <Pin Name="2" Net="3v3" pinOut="2"/>
 </Pins>
 </I>
 <I Name="{35901CBB-825A-2212-CCC8-4389D0351544}" Designator="C18">
 <Pins>
-<Pin Name="1" Net="0V" pinOut="1"/>
+<Pin Name="1" Net="SPEAKER_GND" pinOut="1"/>
 <Pin Name="2" Net="3v3" pinOut="2"/>
 </Pins>
 </I>
 <I Name="{358FFB7A-15B5-6f85-273B-BB4EDF0CE18A}" Designator="C17">
 <Pins>
-<Pin Name="1" Net="0V" pinOut="1"/>
+<Pin Name="1" Net="SPEAKER_GND" pinOut="1"/>
 <Pin Name="2" Net="+8V" pinOut="2"/>
 </Pins>
 </I>
 <I Name="{29B69207-3E04-7af4-76AA-CF2027A14B09}" Designator="C16">
 <Pins>
 <Pin Name="1" Net="+8V" pinOut="1"/>
-<Pin Name="2" Net="0V" pinOut="2"/>
+<Pin Name="2" Net="SPEAKER_GND" pinOut="2"/>
 </Pins>
 </I>
 <I Name="{2968F4FE-4999-6a0f-0CC5-7706EE365D2C}" Designator="C9">
 <Pins>
-<Pin Name="1" Net="0V" pinOut="1"/>
+<Pin Name="1" Net="SPEAKER_GND" pinOut="1"/>
 <Pin Name="2" Net="$UN14" pinOut="2"/>
 </Pins>
 </I>
@@ -986,7 +889,7 @@
 </I>
 <I Name="{35ACA5AC-3263-221b-D5D1-3D95BA0577E8}" Designator="J5">
 <Pins>
-<Pin Name="1" Net="0V" pinOut="5"/>
+<Pin Name="1" Net="SPEAKER_GND" pinOut="5"/>
 </Pins>
 </I>
 <I Name="{35ACA59F-322B-803d-9DF3-0691E4915C81}" Designator="J5">
@@ -996,7 +899,7 @@
 </I>
 <I Name="{35ACA592-31F4-5e5f-6615-CF8D0D1C411B}" Designator="J5">
 <Pins>
-<Pin Name="1" Net="0V" pinOut="7"/>
+<Pin Name="1" Net="SPEAKER_GND" pinOut="7"/>
 </Pins>
 </I>
 <I Name="{35ACA585-31BC-3c81-2E36-978937A826B4}" Designator="J5">
@@ -1008,10 +911,10 @@
 <compClass PartNumber="NONE" PartRef="7805_tab" Symbol="REG_tab" PartName="?" Value="78M33" Power="?">
 <I Name="{358EACF4-513F-259e-B154-A2D3EED3058C}" Designator="S1">
 <Pins>
-<Pin Name="1" Net="0V" pinOut="1"/>
+<Pin Name="1" Net="SPEAKER_GND" pinOut="1"/>
 <Pin Name="2" Net="3v3" pinOut="3"/>
 <Pin Name="3" Net="+8V" pinOut="2"/>
-<Pin Name="4" Net="0V" pinOut="4"/>
+<Pin Name="4" Net="SPEAKER_GND" pinOut="4"/>
 </Pins>
 </I>
 </compClass>
@@ -1060,7 +963,7 @@
 </I>
 <I Name="{16DFB56C-4DEA-0bff-5DB5-419B8FF19218}" Designator="R5">
 <Pins>
-<Pin Name="1" Net="0V" pinOut="2"/>
+<Pin Name="1" Net="SPEAKER_GND" pinOut="2"/>
 <Pin Name="2" Net="$UN6" pinOut="1"/>
 </Pins>
 </I>
@@ -1072,7 +975,7 @@
 </I>
 <I Name="{16D96B1A-4323-32b6-956C-EE8FB5E95927}" Designator="R3">
 <Pins>
-<Pin Name="1" Net="$UN8" pinOut="2"/>
+<Pin Name="1" Net="MIC" pinOut="2"/>
 <Pin Name="2" Net="$UN7" pinOut="1"/>
 </Pins>
 </I>
@@ -1092,7 +995,7 @@
 <compClass PartNumber="NONE" PartRef="2.54x4" Symbol="CONNF" PartName="?" Value="?" Power="?">
 <I Name="{2F9DA078-38FE-5fb3-7069-BAD45E768FDF}" Designator="J4">
 <Pins>
-<Pin Name="1" Net="0V" pinOut="1"/>
+<Pin Name="1" Net="SPEAKER_GND" pinOut="1"/>
 </Pins>
 </I>
 <I Name="{2F9DA06B-38C6-3dd5-398B-83D087017478}" Designator="J4">
@@ -1114,27 +1017,19 @@
 <compClass PartNumber="NONE" PartRef="2.54x2" Symbol="CONNF" PartName="?" Value="?" Power="?">
 <I Name="{2F79DDE4-7196-194d-0803-06E1A2A6471C}" Designator="J3">
 <Pins>
-<Pin Name="1" Net="$UN23" pinOut="1"/>
+<Pin Name="1" Net="SPEAKER" pinOut="1"/>
 </Pins>
 </I>
 <I Name="{2F79DDD7-715E-776f-D125-CFDDCC322CB6}" Designator="J3">
 <Pins>
-<Pin Name="1" Net="0V" pinOut="2"/>
-</Pins>
-</I>
-</compClass>
-<compClass PartNumber="NONE" PartRef="C_dia=6,6mm" Symbol="CAPEL" PartName="?" Value="220u" Power="?">
-<I Name="{2F6D6127-2A2E-76f0-A0A6-0B7C89BDCD99}" Designator="C15">
-<Pins>
-<Pin Name="1" Net="$UN10" pinOut="1"/>
-<Pin Name="2" Net="$UN23" pinOut="2"/>
+<Pin Name="1" Net="SPEAKER_GND" pinOut="2"/>
 </Pins>
 </I>
 </compClass>
 <compClass PartNumber="NONE" PartRef="3x2.54_list" Symbol="CONNF" PartName="?" Value="?" Power="?">
 <I Name="{2F5BED09-2B16-4385-893B-63B13366DFBC}" Designator="J2">
 <Pins>
-<Pin Name="1" Net="0V" pinOut="1"/>
+<Pin Name="1" Net="SPEAKER_GND" pinOut="1"/>
 </Pins>
 </I>
 <I Name="{2F5BECFC-2ADF-21a6-515C-2BAD5DF2C555}" Designator="J2">
@@ -1149,7 +1044,7 @@
 </I>
 <I Name="{16C4ADC9-08C9-6ffb-3BB1-F1CC2D37D062}" Designator="J1">
 <Pins>
-<Pin Name="1" Net="0V" pinOut="1"/>
+<Pin Name="1" Net="SPEAKER_GND" pinOut="1"/>
 </Pins>
 </I>
 <I Name="{16C4ADBC-0892-4e1d-04D3-BAC857C3B5FB}" Designator="J1">
@@ -1159,7 +1054,7 @@
 </I>
 <I Name="{16C4ADAF-085A-2c3f-CCF5-83C4804E9A95}" Designator="J1">
 <Pins>
-<Pin Name="1" Net="$UN8" pinOut="3"/>
+<Pin Name="1" Net="MIC" pinOut="3"/>
 </Pins>
 </I>
 </compClass>
@@ -1216,7 +1111,7 @@
 </I>
 <I Name="{26576C45-0F9C-7714-0ECA-93C358275191}" Designator="C1">
 <Pins>
-<Pin Name="1" Net="$UN8" pinOut="1"/>
+<Pin Name="1" Net="MIC" pinOut="1"/>
 <Pin Name="2" Net="$UN2" pinOut="2"/>
 </Pins>
 </I>
@@ -1225,13 +1120,13 @@
 <I Name="{2F567D86-6A8A-4d9e-FC53-FE2E914E5F96}" Designator="C13">
 <Pins>
 <Pin Name="1" Net="$UN27" pinOut="1"/>
-<Pin Name="2" Net="0V" pinOut="2"/>
+<Pin Name="2" Net="SPEAKER_GND" pinOut="2"/>
 </Pins>
 </I>
 <I Name="{16DF5EA4-3279-73ce-EB83-131CD95D229E}" Designator="C6">
 <Pins>
 <Pin Name="1" Net="$UN4" pinOut="1"/>
-<Pin Name="2" Net="0V" pinOut="2"/>
+<Pin Name="2" Net="SPEAKER_GND" pinOut="2"/>
 </Pins>
 </I>
 </compClass>
@@ -1240,7 +1135,7 @@
 <Pins>
 <Pin Name="1" Net="$UN28" pinOut="2"/>
 <Pin Name="2" Net="RADEN" pinOut="1"/>
-<Pin Name="3" Net="0V" pinOut="3"/>
+<Pin Name="3" Net="SPEAKER_GND" pinOut="3"/>
 </Pins>
 </I>
 </compClass>
@@ -1250,11 +1145,11 @@
 <Pin Name="1" Net="RXAUD" pinOut="1"/>
 <Pin Name="2" Net="RSSI" pinOut="2"/>
 <Pin Name="3" Net="BUSY" pinOut="3"/>
-<Pin Name="4" Net="0V" pinOut="4"/>
+<Pin Name="4" Net="SPEAKER_GND" pinOut="4"/>
 <Pin Name="5" Net="RADEN" pinOut="5"/>
 <Pin Name="6" Net="TXP" pinOut="6"/>
 <Pin Name="7" Net="TXAUD" pinOut="7"/>
-<Pin Name="8" Net="0V" pinOut="8"/>
+<Pin Name="8" Net="SPEAKER_GND" pinOut="8"/>
 <Pin Name="9" Net="TXSH" pinOut="9"/>
 <Pin Name="10" Net="PTT" pinOut="10"/>
 <Pin Name="11" Net="SCK" pinOut="11"/>
@@ -1262,17 +1157,17 @@
 <Pin Name="13" Net="RADIO_CS" pinOut="13"/>
 <Pin Name="14" Net="LOCK" pinOut="14"/>
 <Pin Name="15" Net="+8V" pinOut="15"/>
-<Pin Name="16" Net="0V" pinOut="16"/>
-<Pin Name="17" Net="0V" pinOut="17"/>
-<Pin Name="18" Net="0V" pinOut="18"/>
-<Pin Name="19" Net="0V" pinOut="19"/>
+<Pin Name="16" Net="SPEAKER_GND" pinOut="16"/>
+<Pin Name="17" Net="SPEAKER_GND" pinOut="17"/>
+<Pin Name="18" Net="SPEAKER_GND" pinOut="18"/>
+<Pin Name="19" Net="SPEAKER_GND" pinOut="19"/>
 </Pins>
 </I>
 </compClass>
 <compClass PartNumber="NONE" PartRef="R0805" Symbol="RESIST" PartName="?" Value="10" Power="?">
 <I Name="{29B25D42-81B0-4665-221B-3A06A47ED564}" Designator="R12">
 <Pins>
-<Pin Name="1" Net="0V" pinOut="2"/>
+<Pin Name="1" Net="SPEAKER_GND" pinOut="2"/>
 <Pin Name="2" Net="$UN9" pinOut="1"/>
 </Pins>
 </I>
@@ -1289,9 +1184,9 @@
 <I Name="{29A82B02-3582-6a6b-F421-762491A36677}" Designator="U4">
 <Pins>
 <Pin Name="1" Net="NONE" pinOut="1"/>
-<Pin Name="2" Net="0V" pinOut="2"/>
+<Pin Name="2" Net="SPEAKER_GND" pinOut="2"/>
 <Pin Name="3" Net="$UN24" pinOut="3"/>
-<Pin Name="4" Net="0V" pinOut="4"/>
+<Pin Name="4" Net="SPEAKER_GND" pinOut="4"/>
 <Pin Name="5" Net="$UN10" pinOut="5"/>
 <Pin Name="6" Net="+8V" pinOut="6"/>
 <Pin Name="7" Net="NONE" pinOut="7"/>
@@ -1302,15 +1197,15 @@
 <compClass PartNumber="NONE" PartRef="POT_5x5mm" Symbol="POT" PartName="?" Value="4k7" Power="?">
 <I Name="{296B03C6-81E5-5510-58C6-179063EF3FB3}" Designator="P3">
 <Pins>
-<Pin Name="1" Net="0V" pinOut="1"/>
+<Pin Name="1" Net="SPEAKER_GND" pinOut="1"/>
 <Pin Name="2" Net="$UN14" pinOut="2"/>
 <Pin Name="3" Net="$UN12" pinOut="3"/>
 </Pins>
 </I>
 <I Name="{2947D22F-141D-07c9-8F7F-0E4438170989}" Designator="P4">
 <Pins>
-<Pin Name="1" Net="0V" pinOut="1"/>
-<Pin Name="2" Net="$UN15" pinOut="2"/>
+<Pin Name="1" Net="SPEAKER_GND" pinOut="1"/>
+<Pin Name="2" Net="AUDIO_IN" pinOut="2"/>
 <Pin Name="3" Net="$UN18" pinOut="3"/>
 </Pins>
 </I>
@@ -1343,7 +1238,7 @@
 <I Name="{16D73B2F-1E94-80bd-0673-3BB50D3200DC}" Designator="C5">
 <Pins>
 <Pin Name="1" Net="$UN7" pinOut="1"/>
-<Pin Name="2" Net="0V" pinOut="2"/>
+<Pin Name="2" Net="SPEAKER_GND" pinOut="2"/>
 </Pins>
 </I>
 </compClass>
@@ -1351,7 +1246,7 @@
 <I Name="{16CA1B2E-4204-8116-76CC-215B844744B6}" Designator="C4">
 <Pins>
 <Pin Name="1" Net="MIC_BUTTON" pinOut="1"/>
-<Pin Name="2" Net="0V" pinOut="2"/>
+<Pin Name="2" Net="SPEAKER_GND" pinOut="2"/>
 </Pins>
 </I>
 </compClass>
@@ -1374,7 +1269,7 @@
 <compClass PartNumber="NONE" PartRef="LM358D" Symbol="SPC1" PartName="?" Value="?" Power="?">
 <I Name="{16A9FDAA-617F-4186-F13C-D0FA45C2326E}" Designator="U3">
 <Pins>
-<Pin Name="1" Net="0V" pinOut="4"/>
+<Pin Name="1" Net="SPEAKER_GND" pinOut="4"/>
 <Pin Name="2" Net="+5V" pinOut="8"/>
 </Pins>
 </I>
@@ -1382,19 +1277,19 @@
 <compClass PartNumber="NONE" PartRef="MCP23S17_QFN" Symbol="MCP23S17_QFN" PartName="?" Value="?" Power="?">
 <I Name="{119085CB-453D-8450-AF06-933B9510C33F}" Designator="U2">
 <Pins>
-<Pin Name="1" Net="NONE" pinOut="1"/>
-<Pin Name="2" Net="NONE" pinOut="2"/>
-<Pin Name="3" Net="NONE" pinOut="3"/>
-<Pin Name="4" Net="NONE" pinOut="4"/>
+<Pin Name="1" Net="IO_4" pinOut="1"/>
+<Pin Name="2" Net="IO_5" pinOut="2"/>
+<Pin Name="3" Net="IO_6" pinOut="3"/>
+<Pin Name="4" Net="IO_7" pinOut="4"/>
 <Pin Name="5" Net="+5V" pinOut="5"/>
-<Pin Name="6" Net="0V" pinOut="6"/>
+<Pin Name="6" Net="SPEAKER_GND" pinOut="6"/>
 <Pin Name="7" Net="IO_CS" pinOut="7"/>
 <Pin Name="8" Net="SCK" pinOut="8"/>
 <Pin Name="9" Net="MOSI" pinOut="9"/>
 <Pin Name="10" Net="MISO" pinOut="10"/>
-<Pin Name="11" Net="0V" pinOut="11"/>
-<Pin Name="12" Net="0V" pinOut="12"/>
-<Pin Name="13" Net="0V" pinOut="13"/>
+<Pin Name="11" Net="SPEAKER_GND" pinOut="11"/>
+<Pin Name="12" Net="SPEAKER_GND" pinOut="12"/>
+<Pin Name="13" Net="SPEAKER_GND" pinOut="13"/>
 <Pin Name="14" Net="+5V" pinOut="14"/>
 <Pin Name="15" Net="NONE" pinOut="15"/>
 <Pin Name="16" Net="NONE" pinOut="16"/>
@@ -1406,10 +1301,10 @@
 <Pin Name="22" Net="TONE_ENABLE" pinOut="22"/>
 <Pin Name="23" Net="RADIO_EN" pinOut="23"/>
 <Pin Name="24" Net="BUSY" pinOut="24"/>
-<Pin Name="25" Net="NONE" pinOut="25"/>
-<Pin Name="26" Net="NONE" pinOut="26"/>
-<Pin Name="27" Net="NONE" pinOut="27"/>
-<Pin Name="28" Net="NONE" pinOut="28"/>
+<Pin Name="25" Net="IO_0" pinOut="25"/>
+<Pin Name="26" Net="IO_1" pinOut="26"/>
+<Pin Name="27" Net="IO_2" pinOut="27"/>
+<Pin Name="28" Net="IO_3" pinOut="28"/>
 </Pins>
 </I>
 </compClass>
@@ -1446,7 +1341,7 @@
 <compClass PartNumber="NONE" PartRef="4066_TSSOP14" Symbol="SPC1" PartName="?" Value="?" Power="?">
 <I Name="{08216E48-192B-6e4f-9D05-50A6FB355E1C}" Designator="U1">
 <Pins>
-<Pin Name="1" Net="0V" pinOut="7"/>
+<Pin Name="1" Net="SPEAKER_GND" pinOut="7"/>
 <Pin Name="2" Net="+5V" pinOut="14"/>
 </Pins>
 </I>
@@ -1459,7 +1354,7 @@
 <Pin Name="A0" Net="RSSI" pinOut="A0"/>
 <Pin Name="A1" Net="CTRL_PHB" pinOut="A1"/>
 <Pin Name="A2" Net="CTRL_PHA" pinOut="A2"/>
-<Pin Name="A3" Net="NONE" pinOut="A3"/>
+<Pin Name="A3" Net="IO_A3" pinOut="A3"/>
 <Pin Name="A4" Net="DISP_DS" pinOut="A4"/>
 <Pin Name="A5" Net="DISP_CS" pinOut="A5"/>
 <Pin Name="Aref" Net="NONE" pinOut="AREF"/>
@@ -1470,22 +1365,233 @@
 <Pin Name="D12" Net="MISO" pinOut="D12"/>
 <Pin Name="D13" Net="SCK" pinOut="D13"/>
 <Pin Name="D2" Net="MIC_BUTTON" pinOut="D2"/>
-<Pin Name="D3" Net="NONE" pinOut="D3"/>
+<Pin Name="D3" Net="IO_D3" pinOut="D3"/>
 <Pin Name="D4" Net="RADIO_CS" pinOut="D4"/>
 <Pin Name="D5" Net="LOCK" pinOut="D5"/>
 <Pin Name="D6" Net="CTRL_BUT" pinOut="D6"/>
 <Pin Name="D7" Net="EE_CS" pinOut="D7"/>
 <Pin Name="D8" Net="IO_CS" pinOut="D8"/>
 <Pin Name="D9" Net="TXP" pinOut="D9"/>
-<Pin Name="GND1" Net="0V" pinOut="GND1"/>
-<Pin Name="GND2" Net="0V" pinOut="GND2"/>
-<Pin Name="GND3" Net="0V" pinOut="GND3"/>
-<Pin Name="I2CC" Net="NONE" pinOut="I2CC"/>
-<Pin Name="I2CD" Net="NONE" pinOut="I2CD"/>
+<Pin Name="GND1" Net="SPEAKER_GND" pinOut="GND1"/>
+<Pin Name="GND2" Net="SPEAKER_GND" pinOut="GND2"/>
+<Pin Name="GND3" Net="SPEAKER_GND" pinOut="GND3"/>
+<Pin Name="I2CC" Net="I2CC" pinOut="I2CC"/>
+<Pin Name="I2CD" Net="I2CD" pinOut="I2CD"/>
 <Pin Name="IOREF" Net="NONE" pinOut="IOREF"/>
 <Pin Name="NC" Net="NONE" pinOut="NC"/>
 <Pin Name="RESET" Net="NONE" pinOut="RESET"/>
 <Pin Name="VIN" Net="+8V" pinOut="VIN"/>
+</Pins>
+</I>
+</compClass>
+<compClass PartNumber="NONE" PartRef="C0603" Symbol="CAP" PartName="?" Value="?" Power="?">
+<I Name="{45579D1B-5F30-87af-A265-3C595BC9E174}" Designator="C111">
+<Pins>
+<Pin Name="1" Net="RSSI" pinOut="1"/>
+<Pin Name="2" Net="SPEAKER_GND" pinOut="2"/>
+</Pins>
+</I>
+<I Name="{45578ED6-308A-68ea-FCA0-D5172A249C3F}" Designator="C110">
+<Pins>
+<Pin Name="1" Net="LOCK" pinOut="1"/>
+<Pin Name="2" Net="SPEAKER_GND" pinOut="2"/>
+</Pins>
+</I>
+<I Name="{455785B0-129D-4dbd-0F73-8651E0A67F2F}" Designator="C109">
+<Pins>
+<Pin Name="1" Net="BUSY" pinOut="1"/>
+<Pin Name="2" Net="SPEAKER_GND" pinOut="2"/>
+</Pins>
+</I>
+<I Name="{45577F1C-7D15-1d53-8709-B8C843145B1D}" Designator="C108">
+<Pins>
+<Pin Name="1" Net="RXAUD" pinOut="1"/>
+<Pin Name="2" Net="SPEAKER_GND" pinOut="2"/>
+</Pins>
+</I>
+<I Name="{45577923-6987-58bd-F973-1DD4CE05B4AC}" Designator="C107">
+<Pins>
+<Pin Name="1" Net="RADIO_CS" pinOut="1"/>
+<Pin Name="2" Net="SPEAKER_GND" pinOut="2"/>
+</Pins>
+</I>
+<I Name="{45576EB6-476E-1c27-E0DD-1FEF42BEEBBF}" Designator="C106">
+<Pins>
+<Pin Name="1" Net="MOSI" pinOut="1"/>
+<Pin Name="2" Net="SPEAKER_GND" pinOut="2"/>
+</Pins>
+</I>
+<I Name="{45575535-7418-4dc1-8A77-EA6245BD36A4}" Designator="C105">
+<Pins>
+<Pin Name="1" Net="SCK" pinOut="1"/>
+<Pin Name="2" Net="SPEAKER_GND" pinOut="2"/>
+</Pins>
+</I>
+<I Name="{45574EB0-5EC1-1322-33D8-D7CF0740700D}" Designator="C104">
+<Pins>
+<Pin Name="1" Net="PTT" pinOut="1"/>
+<Pin Name="2" Net="SPEAKER_GND" pinOut="2"/>
+</Pins>
+</I>
+<I Name="{45574665-439F-62e2-1198-C67388F4EECC}" Designator="C103">
+<Pins>
+<Pin Name="1" Net="TXSH" pinOut="1"/>
+<Pin Name="2" Net="SPEAKER_GND" pinOut="2"/>
+</Pins>
+</I>
+<I Name="{455731D6-806F-36b6-E16C-7B8256DB4367}" Designator="C102">
+<Pins>
+<Pin Name="1" Net="TXAUD" pinOut="1"/>
+<Pin Name="2" Net="SPEAKER_GND" pinOut="2"/>
+</Pins>
+</I>
+<I Name="{4557241D-5392-8dfa-04B0-8BDFEDA41E57}" Designator="C101">
+<Pins>
+<Pin Name="1" Net="TXP" pinOut="1"/>
+<Pin Name="2" Net="SPEAKER_GND" pinOut="2"/>
+</Pins>
+</I>
+<I Name="{45571A2D-3312-51a3-8459-4AA4CBB71515}" Designator="C100">
+<Pins>
+<Pin Name="1" Net="RADEN" pinOut="1"/>
+<Pin Name="2" Net="SPEAKER_GND" pinOut="2"/>
+</Pins>
+</I>
+</compClass>
+<compClass PartNumber="NONE" PartRef="DB25_socket_EU" Symbol="PL" PartName="?" Value="?" Power="?">
+<I Name="{45350B53-7ADE-71b6-506C-EAF96BB8AE34}" Designator="J6">
+<Pins>
+<Pin Name="1" Net="AUDIO_IN" pinOut="1"/>
+</Pins>
+</I>
+<I Name="{45350B46-7AA6-4fd7-188D-B3F5954394CE}" Designator="J6">
+<Pins>
+<Pin Name="1" Net="MIC" pinOut="2"/>
+</Pins>
+</I>
+<I Name="{45350B39-7A6F-2df9-E1AF-7CF1BECF7967}" Designator="J6">
+<Pins>
+<Pin Name="1" Net="MIC_BUTTON" pinOut="3"/>
+</Pins>
+</I>
+<I Name="{45350B2C-7A37-8c1b-AAD1-44EDE85A5E01}" Designator="J6">
+<Pins>
+<Pin Name="1" Net="I2CC" pinOut="4"/>
+</Pins>
+</I>
+<I Name="{45350B1F-7A00-6a3d-72F3-0DE911E6439B}" Designator="J6">
+<Pins>
+<Pin Name="1" Net="I2CD" pinOut="5"/>
+</Pins>
+</I>
+<I Name="{45350B12-79C9-485e-3B14-D6E53B712834}" Designator="J6">
+<Pins>
+<Pin Name="1" Net="RXAUD" pinOut="6"/>
+</Pins>
+</I>
+<I Name="{45350B05-7991-2680-0336-9FE164FD0DCE}" Designator="J6">
+<Pins>
+<Pin Name="1" Net="TXAUD" pinOut="7"/>
+</Pins>
+</I>
+<I Name="{45350AF8-795A-84a2-CC58-68DD8E88F267}" Designator="J6">
+<Pins>
+<Pin Name="1" Net="nMUTE" pinOut="8"/>
+</Pins>
+</I>
+<I Name="{45350AEB-7922-62c4-9479-30D9B714D801}" Designator="J6">
+<Pins>
+<Pin Name="1" Net="IO_0" pinOut="9"/>
+</Pins>
+</I>
+<I Name="{45350ADE-78EB-40e5-5D9B-F9D5E19FBD9A}" Designator="J6">
+<Pins>
+<Pin Name="1" Net="IO_1" pinOut="10"/>
+</Pins>
+</I>
+<I Name="{45350AD1-78B3-1f07-25BD-C2D10A2BA234}" Designator="J6">
+<Pins>
+<Pin Name="1" Net="IO_2" pinOut="11"/>
+</Pins>
+</I>
+<I Name="{45350AC4-787C-7d29-EEDF-8BCD34B687CE}" Designator="J6">
+<Pins>
+<Pin Name="1" Net="IO_3" pinOut="12"/>
+</Pins>
+</I>
+<I Name="{45350AB7-7844-5b4a-B600-53C95D426C67}" Designator="J6">
+<Pins>
+<Pin Name="1" Net="IO_4" pinOut="13"/>
+</Pins>
+</I>
+<I Name="{45350AAA-780D-396c-7F22-1CC487CD5101}" Designator="J6">
+<Pins>
+<Pin Name="1" Net="IO_5" pinOut="14"/>
+</Pins>
+</I>
+<I Name="{45350A9D-77D5-178e-4844-E5C0B159369A}" Designator="J6">
+<Pins>
+<Pin Name="1" Net="IO_6" pinOut="15"/>
+</Pins>
+</I>
+<I Name="{45350A90-779E-75b0-1065-AEBCDAE41C34}" Designator="J6">
+<Pins>
+<Pin Name="1" Net="IO_7" pinOut="16"/>
+</Pins>
+</I>
+<I Name="{45350A83-7767-53d1-D987-76B8047001CD}" Designator="J6">
+<Pins>
+<Pin Name="1" Net="IO_D3" pinOut="17"/>
+</Pins>
+</I>
+<I Name="{45350A76-772F-31f3-A1A9-3FB42DFBE667}" Designator="J6">
+<Pins>
+<Pin Name="1" Net="IO_A3" pinOut="18"/>
+</Pins>
+</I>
+<I Name="{45350A69-76F8-9015-6ACB-08B05787CB01}" Designator="J6">
+<Pins>
+<Pin Name="1" Net="SPEAKER" pinOut="19"/>
+</Pins>
+</I>
+<I Name="{45350A5C-76C0-6e36-32EC-D1AC8012B09A}" Designator="J6">
+<Pins>
+<Pin Name="1" Net="SPEAKER_GND" pinOut="20"/>
+</Pins>
+</I>
+<I Name="{45350A4F-7689-4c58-FB0E-9AA8AA9E9534}" Designator="J6">
+<Pins>
+<Pin Name="1" Net="+8V" pinOut="21"/>
+</Pins>
+</I>
+<I Name="{45350A42-7651-2a7a-C330-62A4D3297ACD}" Designator="J6">
+<Pins>
+<Pin Name="1" Net="+5V" pinOut="22"/>
+</Pins>
+</I>
+<I Name="{45350A35-761A-889c-8C51-2BA0FDB56067}" Designator="J6">
+<Pins>
+<Pin Name="1" Net="3v3" pinOut="23"/>
+</Pins>
+</I>
+<I Name="{45350A28-75E2-66bd-5573-F49C26404500}" Designator="J6">
+<Pins>
+<Pin Name="1" Net="SPEAKER_GND" pinOut="24"/>
+</Pins>
+</I>
+<I Name="{45350A1B-75AB-44df-1D95-BD9850CC2A9A}" Designator="J6">
+<Pins>
+<Pin Name="1" Net="SPEAKER_GND" pinOut="25"/>
+</Pins>
+</I>
+<I Name="{45350A0E-7573-2301-E6B7-859479570F34}" Designator="J6">
+<Pins>
+<Pin Name="1" Net="SPEAKER_GND" pinOut="26"/>
+</Pins>
+</I>
+<I Name="{45350A01-753C-8122-AED8-4E8FA3E3F4CD}" Designator="J6">
+<Pins>
+<Pin Name="1" Net="SPEAKER_GND" pinOut="27"/>
 </Pins>
 </I>
 </compClass>
