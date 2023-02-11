@@ -796,7 +796,7 @@
 </Pins>
 </I>
 </compClass>
-<compClass PartNumber="NONE" PartRef="74HCT125" Symbol="SPC1" PartName="?" Value="?" Power="?">
+<compClass PartNumber="NONE" PartRef="74HCT125" Symbol="SPC1" PartName="?" Value="74LVC126" Power="?">
 <I Name="{35D7B4BB-50A1-5d14-14CA-946E7813D4E1}" Designator="U5">
 <Pins>
 <Pin Name="1" Net="SPEAKER_GND" pinOut="7"/>
