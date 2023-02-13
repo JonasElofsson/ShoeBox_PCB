@@ -704,6 +704,28 @@
 <net Name="$UN7" netClass="NONE"/>
 </nets>
 <compClasses>
+<compClass PartNumber="NONE" PartRef="2.54x2" Symbol="CONNF" PartName="?" Value="?" Power="?">
+<I Name="{5A2E33F7-5846-2007-B8BD-5B7B6C260C21}" Designator="J7">
+<Pins>
+<Pin Name="1" Net="+8V" pinOut="1"/>
+</Pins>
+</I>
+<I Name="{5A2E33EA-580E-7e29-81DE-247796B2F1BB}" Designator="J7">
+<Pins>
+<Pin Name="1" Net="SPEAKER_GND" pinOut="2"/>
+</Pins>
+</I>
+<I Name="{2F79DDE4-7196-194d-0803-06E1A2A6471C}" Designator="J3">
+<Pins>
+<Pin Name="1" Net="SPEAKER" pinOut="1"/>
+</Pins>
+</I>
+<I Name="{2F79DDD7-715E-776f-D125-CFDDCC322CB6}" Designator="J3">
+<Pins>
+<Pin Name="1" Net="SPEAKER_GND" pinOut="2"/>
+</Pins>
+</I>
+</compClass>
 <compClass PartNumber="NONE" PartRef="C_dia=6,6mm" Symbol="CAPEL" PartName="?" Value="220u" Power="?">
 <I Name="{455CB1F5-777A-892e-ECE4-D9E0DCBCE299}" Designator="C24">
 <Pins>
@@ -1011,18 +1033,6 @@
 <I Name="{2F9DA051-3857-7a18-CACE-14C8DA183FAB}" Designator="J4">
 <Pins>
 <Pin Name="1" Net="CTRL_PHB" pinOut="4"/>
-</Pins>
-</I>
-</compClass>
-<compClass PartNumber="NONE" PartRef="2.54x2" Symbol="CONNF" PartName="?" Value="?" Power="?">
-<I Name="{2F79DDE4-7196-194d-0803-06E1A2A6471C}" Designator="J3">
-<Pins>
-<Pin Name="1" Net="SPEAKER" pinOut="1"/>
-</Pins>
-</I>
-<I Name="{2F79DDD7-715E-776f-D125-CFDDCC322CB6}" Designator="J3">
-<Pins>
-<Pin Name="1" Net="SPEAKER_GND" pinOut="2"/>
 </Pins>
 </I>
 </compClass>
